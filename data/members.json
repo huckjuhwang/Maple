@@ -140,6 +140,10 @@
     "ocid": "33c86de26fddccb053d1c2652ee78044"
   },
   {
+    "characterName": "요돌쿤",
+    "ocid": "5823f1d4b5a7bf90e20e29f43a97d5ac"
+  },
+  {
     "characterName": "매활",
     "ocid": "1e06952d9d3398a1154d312b13f8cd7f"
   },
@@ -768,10 +772,6 @@
     "ocid": "0875a4cf0aebef60b54f896d688357bb"
   },
   {
-    "characterName": "이용심",
-    "ocid": "7494890d4bbc7fce4aa636cbd49eb9d0"
-  },
-  {
     "characterName": "임나구리",
     "ocid": "b377110c03d6661a38069824f29e4bee"
   },
@@ -812,12 +812,12 @@
     "ocid": "add5d04da0741b31ff244134afc75fbc"
   },
   {
-    "characterName": "지인범학",
-    "ocid": "5d807aaf3f3659d1df50fd53014b68ec"
+    "characterName": "범학지인",
+    "ocid": "c61ea2ae680e0d7e081815f011745a61"
   },
   {
-    "characterName": "범학데벤",
-    "ocid": "61d48d2e0c9ee01f0b04b9cd04d493bf"
+    "characterName": "지인범학",
+    "ocid": "5d807aaf3f3659d1df50fd53014b68ec"
   },
   {
     "characterName": "0618범학",
