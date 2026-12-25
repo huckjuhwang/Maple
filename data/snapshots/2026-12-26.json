@@ -6,7 +6,7 @@
   "masterName": "유킹",
   "memberCount": 356,
   "collectedCount": 356,
-  "collectedAt": "2026-12-25T18:36:56.158Z",
+  "collectedAt": "2026-12-25T19:07:00.068Z",
   "members": [
     {
       "characterName": "깡쫑민",
@@ -816,8 +816,8 @@
       "characterName": "민몌린",
       "job": "히어로",
       "level": 296,
-      "exp": 522172151888686,
-      "expRate": 54.538,
+      "exp": 522772816343869,
+      "expRate": 54.601,
       "combatPower": 205399429,
       "unionLevel": 10001,
       "arcaneForce": 1320,
@@ -1706,7 +1706,7 @@
       "level": 293,
       "exp": 98588048715264,
       "expRate": 25.168,
-      "combatPower": 136522761,
+      "combatPower": 136869343,
       "unionLevel": 8991,
       "arcaneForce": 1320,
       "authenticForce": 570,
