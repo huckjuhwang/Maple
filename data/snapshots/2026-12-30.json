@@ -6,7 +6,7 @@
   "masterName": "유킹",
   "memberCount": 356,
   "collectedCount": 356,
-  "collectedAt": "2026-12-29T20:07:14.731Z",
+  "collectedAt": "2026-12-29T20:36:56.601Z",
   "members": [
     {
       "characterName": "찐돌쿤",
@@ -1464,8 +1464,8 @@
       "characterName": "호피곰",
       "job": "아델",
       "level": 288,
-      "exp": 70825991706441,
-      "expRate": 53.473,
+      "exp": 70834215882321,
+      "expRate": 53.48,
       "combatPower": 151278319,
       "unionLevel": 9762,
       "arcaneForce": 1320,
